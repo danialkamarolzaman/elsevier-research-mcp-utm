@@ -105,6 +105,8 @@ Claude Code without the plugin:
 claude mcp add elsevier -- uvx --from git+https://github.com/danialkamarolzaman/elsevier-research-mcp-utm elsevier-research-mcp-utm
 ```
 
+ChatGPT and Codex: see [ChatGPT and Codex](chatgpt.md).
+
 Other clients (Claude Desktop, Cursor, VS Code): command `uvx`, args `--from`, `git+https://github.com/danialkamarolzaman/elsevier-research-mcp-utm`, `elsevier-research-mcp-utm`. Use option B or C for the key.
 
 ## Updating

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "elsevier-research-mcp-utm",
+  "version": "0.10.0",
+  "description": "Scopus search, abstracts, open-access PDFs, reference export and citation checks, with institution download limits built in (UTM defaults). Unofficial. Needs uv and an Elsevier API key saved with the setup command.",
+  "author": {
+    "name": "danialkamarolzaman",
+    "url": "https://github.com/danialkamarolzaman"
+  },
+  "homepage": "https://github.com/danialkamarolzaman/elsevier-research-mcp-utm",
+  "repository": "https://github.com/danialkamarolzaman/elsevier-research-mcp-utm",
+  "license": "MIT"
+}

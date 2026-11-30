@@ -1,10 +1,10 @@
 # elsevier-research-mcp-utm
 
-A Claude Code plugin and MCP server for searching Scopus and fetching ScienceDirect papers through the official Elsevier APIs, with **institution download limits built in**. The defaults follow the UTM Library e-resource rules.
+A Claude Code plugin and MCP server (also for **ChatGPT** and **Codex**) for searching Scopus and fetching ScienceDirect papers through the official Elsevier APIs, with **institution download limits built in**. The defaults follow the UTM Library e-resource rules.
 
 > **Unofficial.** Not affiliated with or endorsed by Elsevier or Universiti Teknologi Malaysia. Content you fetch is governed by Elsevier's terms and your institution's licence: do not share or redistribute it.
 
-**Status: 0.8.** Search, free-source abstracts, open-access downloads and the verify tools are tested live.
+**Status: 0.10.** Search, free-source abstracts, open-access downloads and the verify tools are tested live.
 
 > **UTM users: closed papers come through your browser.** Tested on campus Wi-Fi in November 2026, the ScienceDirect API refuses full text and UTM Library does not issue an insttoken. The plugin finds the papers and downloads every open-access copy; for closed ones **you log in to EZproxy in Chrome and Claude in Chrome downloads them one at a time** (`browser-fetch` skill), inside the library limits. Safari or other browsers: by hand. See **[closed papers through your browser](docs/manual-full-text.md)**.
 
@@ -20,6 +20,8 @@ A Claude Code plugin and MCP server for searching Scopus and fetching ScienceDir
 
 3. When the plugin is enabled, Claude Code asks for your **API key** (hidden, kept in your system credential store), and optionally an insttoken (leave it empty at UTM) and an email for OpenAlex. Never paste the key into the chat.
 4. Restart Claude Code and ask: *"check my Elsevier access"*.
+
+**ChatGPT or Codex?** See **[docs/chatgpt.md](docs/chatgpt.md)**.
 
 Other MCP clients, or prefer a terminal? Run the setup command in your own terminal. It opens the key page, takes the key with hidden input, checks it, and saves it to a private config file:
 
@@ -116,6 +118,7 @@ a claim -> source verification table and any problem still unresolved.
 |---|---|---|
 | `check_access` | key valid?, access tier, Elsevier quota, limit usage | no |
 | `search_scopus` | Scopus advanced search, sorted by citations, date or relevance | no |
+| `search`, `fetch` | search and abstracts in the form ChatGPT deep research needs | no |
 | `get_abstract` | abstract + metadata: Elsevier (if entitled), then OpenAlex, then Semantic Scholar | no |
 | `find_open_access` | free legal copy (PDF link, licence, version) via OpenAlex | no |
 | `get_fulltext` | ScienceDirect full text as plain text, paged; re-reading is free from cache | **yes** |
@@ -169,6 +172,7 @@ The tool is **headless only through the official APIs**: it never scrapes Scienc
 ## Documentation
 
 - [Setup](docs/setup.md): key, config file, other clients, updating
+- [ChatGPT and Codex](docs/chatgpt.md)
 - [Tools](docs/tools.md)
 - [Access tiers](docs/access-tiers.md)
 - [Closed papers through your browser](docs/manual-full-text.md): Claude in Chrome or by hand (UTM)

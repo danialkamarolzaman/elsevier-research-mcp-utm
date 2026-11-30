@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "elsevier": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "${PLUGIN_ROOT}", "elsevier-research-mcp-utm"],
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 [project]
 name = 'elsevier-research-mcp-utm'
-version = '0.9.0'
-description = 'Unofficial MCP server and Claude Code plugin for the Elsevier Scopus and ScienceDirect APIs, with UTM Library download limits built in.'
+version = '0.10.0'
+description = 'Unofficial MCP server and Claude Code / ChatGPT plugin for the Elsevier Scopus and ScienceDirect APIs, with UTM Library download limits built in.'
 readme = 'README.md'
 license = 'MIT'
 license-files = ['LICENSE']
@@ -11,8 +11,9 @@ dependencies = [
     'mcp>=2.3,<3',
     'httpx>=0.27',
     'pypdf>=4',
+    'typing-extensions>=4.12',
 ]
-keywords = ['mcp', 'elsevier', 'scopus', 'sciencedirect', 'literature-review', 'claude']
+keywords = ['mcp', 'elsevier', 'scopus', 'sciencedirect', 'literature-review', 'claude', 'chatgpt', 'codex']
 classifiers = [
     'Programming Language :: Python :: 3',
     'Operating System :: OS Independent',

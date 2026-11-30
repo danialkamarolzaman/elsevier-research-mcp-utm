@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.0
+
+- ChatGPT and Codex support (not yet tried in those apps): `docs/chatgpt.md` with local setup for ChatGPT
+  desktop / Codex and Secure MCP Tunnel for ChatGPT on the web; OpenAI plugin files `plugin.json`, `mcp.json`.
+- `search` and `fetch` tools in the shape ChatGPT deep research needs. Abstracts only, never counted.
+- Read-only / write annotations on every tool.
+
 ## 0.9.0
 
 - Closed papers through the user's browser. Tested on campus Wi-Fi in November 2026: the ScienceDirect
